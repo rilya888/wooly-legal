@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wooly — Terms of Use</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site"><a class="logo" href="index.html" style="text-decoration:none">🐑</a><span class="name">Wooly <span>Terms</span></span></header>
+  <div class="lang"><a href="#" data-lang="en" class="active">English</a><a href="#" data-lang="ru">Русский</a></div>
+
+  <section data-content="en">
+    <h1>Terms of Use</h1>
+    <p class="updated">Last updated: 10 July 2026</p>
+    <h2>The app</h2>
+    <p>Wooly is an offline subscription tracker for iPhone and Mac. It stores the subscriptions you enter, shows your spending, and schedules local reminders. It does not connect to your bank and has no account or vendor server.</p>
+    <h2>Free trial and one-time purchase</h2>
+    <p>Wooly is free to use for 45 days. During the trial every feature is available. After the trial ends, you can no longer add or delete subscriptions; everything else — your list, totals, insights and local reminders — keeps working, and your existing data is never locked away. To add and delete again, unlock Wooly with a single one-time purchase. There is no subscription and no recurring charge. The exact terms and the price are shown on the onboarding pricing screen before you enter any data.</p>
+    <h2>Payments and refunds</h2>
+    <p>Purchases are processed by Apple through the App Store and are governed by Apple's terms. Refund requests are handled by Apple, not by the developer.</p>
+    <h2>Your data</h2>
+    <p>Your data belongs to you. It is stored on your device and, if you use iCloud, in your own private iCloud database. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    <h2>Disclaimer</h2>
+    <p>Wooly is provided "as is", without warranty of any kind. It is a personal budgeting aid, not financial advice. The developer is not liable for missed charges, incorrect totals, or any decision made based on the app. Reminders depend on your device's notification settings and system state.</p>
+    <h2>Apple standard licence</h2>
+    <p>Use of Wooly is also subject to Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement (EULA)</a>.</p>
+    <h2>Contact</h2>
+    <p><a href="mailto:rilya888@gmail.com">rilya888@gmail.com</a></p>
+  </section>
+
+  <section data-content="ru" class="hidden">
+    <h1>Условия использования</h1>
+    <p class="updated">Обновлено: 10 июля 2026</p>
+    <h2>Приложение</h2>
+    <p>Wooly — офлайн-трекер подписок для iPhone и Mac. Он хранит введённые вами подписки, показывает траты и планирует локальные напоминания. Он не подключается к банку, у него нет аккаунта и сервера разработчика.</p>
+    <h2>Бесплатный период и разовая покупка</h2>
+    <p>Wooly бесплатен в течение 45 дней. Во время пробного периода доступны все функции. После его окончания нельзя добавлять и удалять подписки; всё остальное — список, суммы, аналитика и локальные напоминания — продолжает работать, а существующие данные никогда не блокируются. Чтобы снова добавлять и удалять, разблокируйте Wooly одной разовой покупкой. Нет подписки и нет регулярных списаний. Точные условия и цена показаны на экране онбординга до того, как вы введёте какие-либо данные.</p>
+    <h2>Платежи и возвраты</h2>
+    <p>Покупки обрабатываются Apple через App Store и регулируются условиями Apple. Запросы на возврат обрабатывает Apple, а не разработчик.</p>
+    <h2>Ваши данные</h2>
+    <p>Ваши данные принадлежат вам. Они хранятся на устройстве и, если вы используете iCloud, в вашей собственной приватной базе iCloud. См. <a href="privacy.html">Политику конфиденциальности</a>.</p>
+    <h2>Отказ от ответственности</h2>
+    <p>Wooly предоставляется «как есть», без каких-либо гарантий. Это личный помощник для учёта трат, а не финансовый совет. Разработчик не несёт ответственности за пропущенные списания, неверные суммы или любые решения, принятые на основе приложения. Напоминания зависят от настроек уведомлений и состояния вашего устройства.</p>
+    <h2>Стандартная лицензия Apple</h2>
+    <p>Использование Wooly также регулируется <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Лицензионным соглашением Apple с конечным пользователем (EULA)</a>.</p>
+    <h2>Контакт</h2>
+    <p><a href="mailto:rilya888@gmail.com">rilya888@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 Oleksandr Rylkov · <a href="index.html">All policies</a></footer>
+</div>
+<script>
+document.querySelectorAll('.lang a').forEach(function(a){
+  a.onclick=function(e){e.preventDefault();var l=a.dataset.lang;
+    document.querySelectorAll('.lang a').forEach(function(x){x.classList.toggle('active',x===a)});
+    document.querySelectorAll('[data-content]').forEach(function(s){s.classList.toggle('hidden',s.dataset.content!==l)});
+    document.documentElement.lang=l;};
+});
+if((navigator.language||'').slice(0,2)==='ru'){document.querySelector('.lang a[data-lang=ru]').click();}
+</script>
+</body>
+</html>
